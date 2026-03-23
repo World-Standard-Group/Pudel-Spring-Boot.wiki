@@ -138,7 +138,7 @@ cp .env.example .env
 java -jar pudel-core/target/pudel-core-2.2.0.jar
 ```
 
-See [Getting Started](./getting-started) for detailed setup.
+See [Getting Started](./Getting-Start) for detailed setup.
 
 ---
 
