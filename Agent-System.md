@@ -195,7 +195,7 @@ Agent operations count against storage capacity:
 | Memory entries | Memory limit |
 | Custom tables | No specific limit |
 
-See [Subscriptions](./subscription) for tier limits.
+See [Subscriptions](./Subscription-System) for tier limits.
 
 ---
 
@@ -221,7 +221,7 @@ public class MyTools implements AgentToolProvider {
 context.getAgentToolRegistry().registerProvider("my-plugin", new MyTools());
 ```
 
-See [Plugin Development](./plugin-development) for details.
+See [Plugin Development](./Plugin-Development) for details.
 
 ---
 
