@@ -2,7 +2,7 @@
 
 Welcome to the official Pudel documentation! Pudel is an AI-powered Discord bot framework with an annotation-based plugin system.
 
-**Current Version: 2.2.0**
+**Current Version: 2.2.1**
 
 ---
 
@@ -142,4 +142,4 @@ See [Getting Started](./Getting-Start) for detailed setup.
 
 ---
 
-*Last updated: 2026-02-03 for Pudel v2.2.0*
+*Last updated: 2026-03-23 for Pudel v2.2.1*
