@@ -25,18 +25,18 @@ Welcome to the official Pudel documentation! Pudel is an AI-powered Discord bot 
 
 | Guide | Description |
 |-------|-------------|
-| [🚀 Getting Started](./getting-started) | Quick setup guide |
-| [🔌 Plugin Development](./plugin-development) | **NEW!** Annotation-based plugins |
-| [📖 Commands](./commands) | Full command reference |
-| [⚙️ Configuration](./configuration) | Configuration options |
-| [🤖 Agent System](./agent) | AI data management |
-| [🌐 REST API](./api) | API reference |
-| [🎙️ Voice & DAVE](./voice-dave) | Voice features |
-| [💳 Subscriptions](./subscription) | Tier system |
-| [⚖️ Licensing](./licensing) | License guide |
-| [🏠 Self-Hosting](./self-hosting) | Host your own |
-| [📋 Cheat Sheet](./cheatsheet) | Quick reference |
-| [❓ FAQ](./faq) | Common questions |
+| [🚀 Getting Started](./Getting-Start) | Quick setup guide |
+| [🔌 Plugin Development](./Plugin-Development) | **NEW!** Annotation-based plugins |
+| [📖 Commands](./Built-in-Command) | Full command reference |
+| [⚙️ Configuration](./Configuration-.yml) | Configuration options |
+| [🤖 Agent System](./Agent-System) | AI data management |
+| [🌐 REST API](./API-Reference) | API reference |
+| [🎙️ Voice & DAVE](./Voice-&-DAVE-Implemented) | Voice features |
+| [💳 Subscriptions](./Subscription-System) | Tier system |
+| [⚖️ Licensing](./Licensing) | License guide |
+| [🏠 Self-Hosting](./Self-Hosting) | Host your own |
+| [📋 Cheat Sheet](./Cheat-Sheet) | Quick reference |
+| [❓ FAQ](./F.A.Q.) | Common questions |
 
 ---
 
