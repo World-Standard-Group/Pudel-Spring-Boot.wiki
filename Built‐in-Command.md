@@ -1,6 +1,6 @@
 # Commands Reference
 
-Complete reference for all Pudel v2.2.0 commands.
+Complete reference for all Pudel v2.2.1 commands.
 
 ---
 
@@ -145,7 +145,7 @@ public void play(CommandContext ctx) {
 }
 ```
 
-See [Plugin Development](./plugin-development) for creating custom commands.
+See [Plugin Development](./Plugin-Development) for creating custom commands.
 
 ---
 
@@ -173,4 +173,4 @@ Text commands (`!ping`, `!help`) respond publicly.
 
 ---
 
-*Pudel v2.2.0 — All built-in commands use the same `@Plugin` annotation pattern as plugins*
+*Pudel v2.2.1 — All built-in commands use the same `@Plugin` annotation pattern as plugins*
