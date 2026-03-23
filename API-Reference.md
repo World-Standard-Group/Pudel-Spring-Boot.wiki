@@ -517,12 +517,6 @@ Authenticate with Mutual RSA - submit signed challenge.
 }
 ```
 
-### POST /api/admin/auth ⚠️ DEPRECATED
-
-**Status:** Returns `410 GONE`
-
-This endpoint has been removed. Use `/api/admin/auth/mutual` instead.
-
 ### POST /api/admin/logout
 
 Invalidate admin session.
